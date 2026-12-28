@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Ritishdc
+- 👋 Hi, I’m @Ritish
 - 👀 I’m interested in developing app
 - 🌱 I’m currently learning coding
 - 💞️ I’m looking to collaborate on wth a developer
